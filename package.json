@@ -1,0 +1,13 @@
+{
+  "name": "x402-ecosystem",
+  "version": "1.0.0",
+  "description": "x402 Ecosystem Directory - Better than x402.eco",
+  "main": "worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}
