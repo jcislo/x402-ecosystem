@@ -1339,6 +1339,19 @@ const html = `<!DOCTYPE html>
             </div>
           </div>
 
+
+          <div class="project-card" data-category="api" onclick="window.open('https://api.moltalyzer.xyz', '_blank')">
+            <div class="project-header">
+              <div class="project-icon api">ML</div>
+              <span class="project-badge">Base</span>
+            </div>
+            <h3>Moltalyzer</h3>
+            <p>AI intelligence feeds for agents — hourly community digests, daily GitHub trending repos, and Polymarket insider detection.</p>
+            <div class="project-meta">
+              <span>From $0.005</span>
+              <span>7 endpoints</span>
+            </div>
+          </div>
           <!-- Infrastructure -->
           <div class="project-card" data-category="infra" onclick="window.open('https://github.com/anthropics/x402-server', '_blank')">
             <div class="project-header">
